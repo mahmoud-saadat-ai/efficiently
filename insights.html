@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Insights — Efficiently</title>
+  <meta name="description" content="Field notes and research debriefs on building Physical AI: where expensive mistakes hide in hardware, autonomy, and sensing.">
+
+  <meta property="og:title" content="Insights — Efficiently">
+  <meta property="og:description" content="Field notes and research debriefs on building Physical AI: where expensive mistakes hide in hardware, autonomy, and sensing.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://efficiently.world/insights">
+  <meta property="og:site_name" content="Efficiently">
+  <meta property="og:image" content="https://efficiently.world/assets/og-image.png">
+  <meta name="twitter:image" content="https://efficiently.world/assets/og-image.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Insights — Efficiently">
+  <meta name="twitter:description" content="Field notes and research debriefs on building Physical AI: where expensive mistakes hide in hardware, autonomy, and sensing.">
+
+  <link rel="icon" type="image/png" href="assets/favicon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/favicon-192.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <nav class="eff-nav">
+    <div class="eff-nav__inner">
+      <a href="index.html" class="eff-nav__logo">
+        <img src="assets/logo-crisp.png" alt="Efficiently" class="eff-nav__logo-img" width="833" height="134" decoding="async">
+      </a>
+      <button class="eff-nav__toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="eff-nav__links">
+        <li><a href="index.html" class="eff-nav__link">Home</a></li>
+        <li><a href="about.html" class="eff-nav__link">About</a></li>
+        <li><a href="services.html" class="eff-nav__link">Services</a></li>
+        <li><a href="insights.html" class="eff-nav__link">Insights</a></li>
+        <li><a href="contact.html" class="eff-nav__cta">Book a Call</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Intro -->
+  <section class="eff-section--compact" style="padding-top: calc(var(--eff-nav-height) + 4rem);">
+    <div class="eff-container--narrow">
+      <p class="eff-label eff-fade-up">Insights</p>
+      <div class="eff-spacer-sm"></div>
+      <h1 class="eff-h2 eff-fade-up eff-delay-1">Field notes on building Physical AI.</h1>
+      <div class="eff-spacer-sm"></div>
+      <p class="eff-body-lg eff-fade-up eff-delay-2">
+        Research debriefs, market notes, and lessons from building silicon, radar, and vehicles. Written for founders and investors who'd rather find the mistake on paper.
+      </p>
+    </div>
+  </section>
+
+  <!-- Article -->
+  <section class="eff-section--compact eff-section--alt">
+    <article class="eff-container--narrow" id="where-mistakes-hide">
+      <p class="eff-label eff-fade-up">Field Note · December 2026</p>
+      <div class="eff-spacer-sm"></div>
+      <h2 class="eff-h3 eff-fade-up">Where $10M mistakes hide in Physical AI</h2>
+      <div class="eff-spacer-md"></div>
+      <p class="eff-body eff-fade-up">
+        Most Physical AI companies don't fail because the model is weak. They fail because physics, hardware, software, capital, manufacturing, and customers didn't line up at the same time. After two decades across power ICs, autonomous vehicles, and imaging radar, these are the five places I look first.
+      </p>
+      <div class="eff-spacer-md"></div>
+
+      <h3 class="eff-h4 eff-fade-up" style="margin-bottom: 0.4rem;">1. Overbuilding the first product</h3>
+      <p class="eff-body eff-fade-up">Good teams add sensors, compute, and features "just in case." Every one of them adds cost, power, thermal load, and validation time. <strong class="eff-white-text">Ask: what is the minimum system that actually wins the first customer?</strong></p>
+      <div class="eff-spacer-md"></div>
+
+      <h3 class="eff-h4 eff-fade-up" style="margin-bottom: 0.4rem;">2. An architecture you can't manufacture</h3>
+      <p class="eff-body eff-fade-up">A prototype that works on the bench can be impossible to build at volume: single-source parts, hand-tuned calibration, tolerances nobody checked. <strong class="eff-white-text">Ask: what changes between unit 10 and unit 1,000?</strong></p>
+      <div class="eff-spacer-md"></div>
+
+      <h3 class="eff-h4 eff-fade-up" style="margin-bottom: 0.4rem;">3. Schedules that disappear into integration</h3>
+      <p class="eff-body eff-fade-up">Subsystems hit their milestones; the system doesn't. Integration, EMC, and field testing are where months go missing. <strong class="eff-white-text">Ask: when does the full system first run end to end, and on what hardware?</strong></p>
+      <div class="eff-spacer-md"></div>
+
+      <h3 class="eff-h4 eff-fade-up" style="margin-bottom: 0.4rem;">4. A demo that isn't a product</h3>
+      <p class="eff-body eff-fade-up">Demos run in good weather, on charged batteries, with an engineer standing by. Products need reliability, serviceability, and a supply chain. <strong class="eff-white-text">Ask: what has to be true for this to run unattended for a year?</strong></p>
+      <div class="eff-spacer-md"></div>
+
+      <h3 class="eff-h4 eff-fade-up" style="margin-bottom: 0.4rem;">5. Brilliant technology nobody can explain</h3>
+      <p class="eff-body eff-fade-up">Investors and customers buy outcomes, not block diagrams. If the team can't say why it matters in one sentence, the round and the pilot both stall. <strong class="eff-white-text">Ask: who pays, for what result, and why now?</strong></p>
+      <div class="eff-spacer-lg"></div>
+
+      <p class="eff-h4 eff-accent-text eff-fade-up">The best time to find a $10M mistake is when it costs $10K.</p>
+    </article>
+  </section>
+
+  <!-- Subscribe / follow -->
+  <section class="eff-section">
+    <div class="eff-container eff-text-center">
+      <div class="eff-fade-up">
+        <h2 class="eff-h2">More debriefs are coming.</h2>
+        <div class="eff-spacer-md"></div>
+        <p class="eff-body-lg" style="max-width: 560px; margin: 0 auto;">
+          Physical AI research debriefs and market notes, posted on LinkedIn first.
+        </p>
+        <div class="eff-spacer-lg"></div>
+        <div class="eff-btn-group eff-btn-group--center">
+          <a href="https://linkedin.com/company/efficiently" target="_blank" rel="noopener noreferrer" class="eff-btn eff-btn--primary">Follow on LinkedIn →</a>
+          <a href="contact.html" class="eff-btn eff-btn--outline">Book a Call</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="eff-footer">
+    <div class="eff-footer__inner">
+      <div class="eff-footer__brand">
+        <div class="eff-footer__brand-name">
+          <img src="assets/logo-crisp.png" alt="Efficiently" class="eff-footer__logo" width="833" height="134" decoding="async">
+        </div>
+        <p class="eff-footer__brand-desc">I've built semiconductors, autonomous vehicles, imaging radar, and SDV platforms. Now I advise and invest in founders building Physical AI.</p>
+      </div>
+      <div class="eff-footer__nav">
+        <div>
+          <div class="eff-footer__col-title">Pages</div>
+          <ul class="eff-footer__col-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="contact.html">Book a Call</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="eff-footer__col-title">Connect</div>
+          <ul class="eff-footer__col-links">
+            <li><a href="mailto:hello@efficiently.world">Email</a></li>
+            <li><a href="https://linkedin.com/company/efficiently" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="eff-footer__bottom">
+      <p class="eff-footer__copy">&copy; 2026 Efficiently. All rights reserved.</p>
+      <p class="eff-footer__tagline">Build. Ship. Scale.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

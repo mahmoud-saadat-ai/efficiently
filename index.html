@@ -12,6 +12,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://efficiently.world">
   <meta property="og:site_name" content="Efficiently">
+  <meta property="og:image" content="https://efficiently.world/assets/og-image.png">
+  <meta name="twitter:image" content="https://efficiently.world/assets/og-image.png">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
@@ -47,6 +49,7 @@
         <li><a href="index.html" class="eff-nav__link">Home</a></li>
         <li><a href="about.html" class="eff-nav__link">About</a></li>
         <li><a href="services.html" class="eff-nav__link">Services</a></li>
+        <li><a href="insights.html" class="eff-nav__link">Insights</a></li>
         <li><a href="contact.html" class="eff-nav__cta">Book a Call</a></li>
       </ul>
     </div>
@@ -255,8 +258,52 @@
     </div>
   </section>
 
+  <!-- ===== SELECTED WORK ===== -->
+  <section class="eff-section">
+    <div class="eff-container">
+      <div class="eff-text-center" style="margin-bottom: var(--eff-space-xl);">
+        <p class="eff-label eff-fade-up">Selected Work</p>
+        <div class="eff-spacer-sm"></div>
+        <h2 class="eff-h2 eff-fade-up eff-delay-1">Founders I've worked with</h2>
+      </div>
+
+      <div class="eff-grid-3">
+        <div class="eff-card eff-card--no-hover eff-card--accent-top eff-fade-up">
+          <p class="eff-label" style="margin-bottom: 0.5rem;">mmWave &amp; Sensing</p>
+          <h4 class="eff-h4" style="margin-bottom: 0.5rem;">Movandi</h4>
+          <p class="eff-frag">mmWave sensing roadmap. FMCW radar and gesture-sensing simulation. Link budgets.</p>
+        </div>
+        <div class="eff-card eff-card--no-hover eff-card--accent-top eff-fade-up eff-delay-1">
+          <p class="eff-label" style="margin-bottom: 0.5rem;">Autonomy Data</p>
+          <h4 class="eff-h4" style="margin-bottom: 0.5rem;">Matt3r</h4>
+          <p class="eff-frag">Real-world driving scenarios for ADAS and autonomy. Dataset strategy and fundraising.</p>
+        </div>
+        <div class="eff-card eff-card--no-hover eff-card--accent-top eff-fade-up eff-delay-2">
+          <p class="eff-label" style="margin-bottom: 0.5rem;">Displays</p>
+          <h4 class="eff-h4" style="margin-bottom: 0.5rem;">Brelyon</h4>
+          <p class="eff-frag">Investor introductions and business-development strategy.</p>
+        </div>
+        <div class="eff-card eff-card--no-hover eff-card--accent-top eff-fade-up eff-delay-1">
+          <p class="eff-label" style="margin-bottom: 0.5rem;">Battery Intelligence</p>
+          <h4 class="eff-h4" style="margin-bottom: 0.5rem;">Zitara</h4>
+          <p class="eff-frag">Fundraising and key hires.</p>
+        </div>
+        <div class="eff-card eff-card--no-hover eff-card--accent-top eff-fade-up eff-delay-2">
+          <p class="eff-label" style="margin-bottom: 0.5rem;">Edge Hardware</p>
+          <h4 class="eff-h4" style="margin-bottom: 0.5rem;">LuminX</h4>
+          <p class="eff-frag">Schematic and release reviews for an RK3588 compute board and LED power board, before manufacturing.</p>
+        </div>
+        <div class="eff-card eff-card--no-hover eff-card--accent-top eff-fade-up eff-delay-3">
+          <p class="eff-label" style="margin-bottom: 0.5rem;">Industrial Filtration</p>
+          <h4 class="eff-h4" style="margin-bottom: 0.5rem;">Pyne</h4>
+          <p class="eff-frag">Advisor. Seed fundraising strategy and investor pipeline.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== WHO I WORK WITH ===== -->
-  <section class="eff-section--compact">
+  <section class="eff-section--compact eff-section--alt">
     <div class="eff-container eff-text-center">
       <p class="eff-label eff-fade-up" style="margin-bottom: var(--eff-space-md);">Who I Work With</p>
       <h2 class="eff-h2 eff-fade-up eff-delay-1" style="margin-bottom: var(--eff-space-md);">
@@ -264,14 +311,13 @@
       </h2>
       <div class="eff-fade-up eff-delay-2" style="display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; max-width: 760px; margin: 0 auto var(--eff-space-lg) auto;">
         <span class="eff-pill">Robotics</span>
-        <span class="eff-pill">Autonomy</span>
+        <span class="eff-pill">Autonomy &amp; Automotive</span>
+        <span class="eff-pill">Sensing &amp; Radar</span>
         <span class="eff-pill">Industrial AI</span>
-        <span class="eff-pill">Automotive</span>
-        <span class="eff-pill">Defense</span>
-        <span class="eff-pill">Logistics</span>
-        <span class="eff-pill">Energy</span>
-        <span class="eff-pill">Infrastructure</span>
       </div>
+      <p class="eff-muted-text eff-fade-up eff-delay-2" style="font-size: 0.85rem; margin: calc(-1 * var(--eff-space-md)) auto var(--eff-space-lg) auto;">
+        Also: defense, energy, logistics, and infrastructure — when the hardware is the hard part.
+      </p>
       <p class="eff-body-lg eff-fade-up eff-delay-3" style="max-width: 640px; margin: 0 auto;">
         Especially companies where <strong class="eff-white-text">hardware makes the software better — and the software makes the hardware more valuable.</strong>
       </p>
@@ -279,7 +325,7 @@
   </section>
 
   <!-- ===== CTA ===== -->
-  <section class="eff-section eff-section--alt">
+  <section class="eff-section">
     <div class="eff-container eff-text-center">
       <div class="eff-fade-up">
         <h2 class="eff-h2">Why Efficiently?</h2>
@@ -317,7 +363,8 @@
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="services.html">Services</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="contact.html">Book a Call</a></li>
           </ul>
         </div>
         <div>

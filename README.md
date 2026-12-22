@@ -14,10 +14,11 @@ Efficiently backs and advises companies building real-world AI systems — robot
 
 | Page | File | Description |
 |------|------|-------------|
-| Home | `index.html` | Hero, core belief, Physical AI domains, differentiator |
-| Thesis | `thesis.html` | Three-pillar investment thesis and comparison |
+| Home | `index.html` | Hero, core belief, Build/Ship/Scale, selected client work, sectors |
+| About | `about.html` | Career eras, credentials |
 | Services | `services.html` | Advisory & investment engagement details |
-| Contact | `contact.html` | Contact form, direct info, newsletter signup |
+| Insights | `insights.html` | Field notes and Physical AI research debriefs |
+| Contact | `contact.html` | Contact form and booking |
 
 ## Tech Stack
 
@@ -32,7 +33,8 @@ Efficiently backs and advises companies building real-world AI systems — robot
 ```
 efficiently/
   index.html              Home page
-  thesis.html             Thesis page
+  about.html              About page
+  insights.html           Insights / field notes
   services.html           Services page
   contact.html            Contact page
   css/
@@ -62,7 +64,7 @@ npx serve .
 | `--eff-bg-primary` | `#0a0a0a` | Page background |
 | `--eff-bg-secondary` | `#111111` | Alternating sections |
 | `--eff-bg-card` | `#161616` | Card backgrounds |
-| `--eff-accent` | `#c8ff00` | Primary accent (lime-green) |
+| `--eff-accent` | `#00a693` | Primary accent (Efficiently teal) |
 | `--eff-text-primary` | `#f0f0f0` | Headings & body text |
 | `--eff-text-secondary` | `#a0a0a0` | Supporting text |
 
@@ -88,7 +90,7 @@ Before going live with a custom domain, update these placeholders:
 - [ ] LinkedIn URL: replace `linkedin.com/company/efficiently` in `contact.html` and footer
 - [ ] Contact form: connect to [Formspree](https://formspree.io), [Netlify Forms](https://docs.netlify.com/forms/setup/), or your preferred backend
 - [ ] Newsletter form: connect to Mailchimp, ConvertKit, or similar
-- [ ] Open Graph image: add `og:image` meta tags with a branded preview image
+- [x] Open Graph image: `assets/og-image.png` (1200×630)
 - [ ] Custom domain: configure in GitHub repo Settings > Pages > Custom domain
 
 ## Custom Domain Setup

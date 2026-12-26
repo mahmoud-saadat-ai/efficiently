@@ -87,7 +87,7 @@ Update these three variables in `css/styles.css`:
 Before going live with a custom domain, update these placeholders:
 
 - [ ] Email address: replace `hello@efficiently.world` in `contact.html`
-- [ ] LinkedIn URL: replace `linkedin.com/company/efficiently` in `contact.html` and footer
+- [ ] LinkedIn URL: replace `linkedin.com/company/efficiently-world` in `contact.html` and footer
 - [ ] Contact form: connect to [Formspree](https://formspree.io), [Netlify Forms](https://docs.netlify.com/forms/setup/), or your preferred backend
 - [ ] Newsletter form: connect to Mailchimp, ConvertKit, or similar
 - [x] Open Graph image: `assets/og-image.png` (1200×630)

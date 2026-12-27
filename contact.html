@@ -55,41 +55,23 @@
     </div>
   </nav>
 
-  <!-- ===== PAGE HEADER ===== -->
-  <section class="eff-section" style="padding-top: calc(var(--eff-nav-height) + 4rem); padding-bottom: var(--eff-space-lg);">
-    <div class="eff-container--narrow eff-text-center">
-      <p class="eff-label eff-fade-up" style="margin-bottom: var(--eff-space-md);">Let's Talk</p>
-      <h1 class="eff-h1 eff-fade-up eff-delay-1">What's hard right now?</h1>
-      <div class="eff-spacer-md"></div>
-      <div class="eff-statement eff-fade-up eff-delay-2" style="max-width: 520px; margin: 0 auto;">
-        <p>You're building something difficult.</p>
-        <p><strong>Good.</strong> Tell me what it is.</p>
-      </div>
-      <div class="eff-spacer-md"></div>
-      <div class="eff-fade-up eff-delay-3" style="display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: center; max-width: 620px; margin: 0 auto;">
-        <span class="eff-pill">Architecture</span>
-        <span class="eff-pill">Product</span>
-        <span class="eff-pill">Hiring</span>
-        <span class="eff-pill">Fundraising</span>
-        <span class="eff-pill">Customers</span>
-        <span class="eff-pill">Manufacturing</span>
-        <span class="eff-pill">Prototype → production</span>
-      </div>
+  <section class="eff-pagehead">
+    <div class="eff-container">
+      <h1 class="eff-display eff-fade-up">What's <span class="eff-accent-text">hard</span> right now?</h1>
     </div>
   </section>
 
-  <!-- ===== CONTACT FORM + INFO ===== -->
-  <section class="eff-section--compact" style="padding-top: 0;">
-    <div class="eff-container">
-      <div class="eff-grid-2" style="align-items: start;">
-
-        <!-- Contact Form -->
-        <div class="eff-card eff-card--no-hover eff-card--accent-top eff-fade-up eff-delay-1">
-          <h3 class="eff-h3" style="margin-bottom: 0.5rem;">Don't send me the pitch deck.</h3>
-          <p class="eff-frag" style="margin-bottom: var(--eff-space-md);">
-            Send me the problem. A one-pager, an architecture diagram, a schematic, a rough idea — or just an email.
-          </p>
-
+  <section class="eff-section eff-section--top0">
+    <div class="eff-container eff-contact">
+      <div class="eff-contact__call eff-fade-up">
+        <svg class="eff-ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><path d="M24 13v11l8 5"/></svg>
+        <h2 class="eff-h1">30 minutes.<br>No pitch.</h2>
+        <a href="https://calendar.app.google/1EF3tfwvAqGFfaAu5" target="_blank" rel="noopener noreferrer" class="eff-btn eff-btn--dark">Book a call →</a>
+        <p><a href="mailto:hello@efficiently.world">hello@efficiently.world</a><br>
+        <a href="https://www.linkedin.com/company/efficiently-world/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+      </div>
+      <div class="eff-card eff-card--no-hover eff-fade-up">
+        <h2 class="eff-h3" style="margin-bottom: var(--eff-space-md);">Or send me the problem</h2>
           <form id="eff-contact-form" class="eff-form">
             <div>
               <label for="eff-name" class="eff-form__label">Name</label>
@@ -128,92 +110,17 @@
             </button>
             <p id="eff-form-status" class="eff-muted-text" style="font-size: 0.85rem; min-height: 1.2rem;"></p>
           </form>
-        </div>
-
-        <!-- Contact Info -->
-        <div class="eff-fade-up eff-delay-2">
-
-          <!-- Schedule a Call -->
-          <div class="eff-card eff-card--no-hover eff-card--accent-top" style="margin-bottom: var(--eff-space-md);">
-            <h4 class="eff-h4" style="margin-bottom: var(--eff-space-sm);">30 minutes.</h4>
-            <p class="eff-frag" style="margin-bottom: var(--eff-space-md);">
-              No pitch. No sales process. No obligation. Just a conversation about the thing you're trying to build.
-            </p>
-            <a
-              href="https://calendar.app.google/1EF3tfwvAqGFfaAu5"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="eff-btn eff-btn--primary"
-              style="width: 100%; justify-content: center;"
-            >
-              Start the conversation →
-            </a>
-          </div>
-
-          <!-- Direct Contact -->
-          <div class="eff-card eff-card--no-hover" style="margin-bottom: var(--eff-space-md);">
-            <h4 class="eff-h4" style="margin-bottom: var(--eff-space-md);">Direct Contact</h4>
-            <div style="display: flex; flex-direction: column; gap: 1rem;">
-              <div class="eff-contact-field">
-                <p class="eff-contact-label">Email</p>
-                <a href="mailto:hello@efficiently.world" class="eff-contact-value">hello@efficiently.world</a>
-              </div>
-              <div class="eff-contact-field">
-                <p class="eff-contact-label">LinkedIn</p>
-                <a href="https://www.linkedin.com/company/efficiently-world/" target="_blank" rel="noopener noreferrer" class="eff-contact-value">linkedin.com/company/efficiently-world</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- What to expect -->
-          <div class="eff-card eff-card--no-hover">
-            <h4 class="eff-h4" style="margin-bottom: var(--eff-space-md);">Send me the short version</h4>
-            <p class="eff-question">What are you building?</p>
-            <p class="eff-question">What's technically hard?</p>
-            <p class="eff-question">Why now?</p>
-            <p class="eff-question">Why you?</p>
-            <div class="eff-spacer-sm"></div>
-            <p class="eff-muted-text" style="font-size: 0.85rem;">You'll hear back within two business days.</p>
-          </div>
-
-        </div>
-
       </div>
     </div>
   </section>
 
-  <!-- ===== NEWSLETTER ===== -->
-  <section class="eff-section eff-section--alt">
-    <div class="eff-container--narrow eff-text-center">
-      <div class="eff-fade-up">
-        <p class="eff-label" style="margin-bottom: var(--eff-space-md);">Stay Updated</p>
-        <h2 class="eff-h2">Join the Newsletter</h2>
-        <div class="eff-spacer-sm"></div>
-        <p class="eff-body-lg" style="max-width: 440px; margin: 0 auto;">
-          One email a month on sensing, robotics, and Physical AI — tradeoffs, not hype.
-        </p>
-        <div class="eff-spacer-lg"></div>
-
-        <form class="eff-form eff-form--inline">
-          <input type="email" name="email" required class="eff-form__input" placeholder="your@email.com">
-          <button type="submit" class="eff-btn eff-btn--primary">Subscribe</button>
-        </form>
-
-        <p class="eff-muted-text" style="font-size: 0.8rem; margin-top: var(--eff-space-sm);">
-          No spam. Unsubscribe anytime.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== FOOTER ===== -->
   <footer class="eff-footer">
     <div class="eff-footer__inner">
       <div class="eff-footer__brand">
         <div class="eff-footer__brand-name">
           <img src="assets/logo-crisp.png" alt="Efficiently" class="eff-footer__logo" width="833" height="134" decoding="async">
         </div>
-        <p class="eff-footer__brand-desc">I've built semiconductors, autonomous vehicles, imaging radar, and SDV platforms. Now I advise and invest in founders building Physical AI.</p>
+        <p class="eff-footer__brand-desc">Advising and investing in Physical AI.</p>
       </div>
       <div class="eff-footer__nav">
         <div>

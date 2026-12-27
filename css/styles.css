@@ -1373,8 +1373,7 @@ img {
 .eff-logo img { width: auto; height: auto; max-width: min(74%, 250px); max-height: 130px; }
 .eff-logo--stealth { background: none; border: 2px dashed var(--eff-text-muted); }
 .eff-logo--stealth strong { font-size: clamp(1rem, 2.2vw, 1.5rem); font-weight: 700; text-align: center; color: var(--eff-white); }
-.eff-logos p { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; margin-top: 0.8rem; color: var(--eff-text-secondary); }
-.eff-logos em { font-style: normal; font-weight: 600; color: var(--eff-white); }
+.eff-logos p { margin-top: 0.8rem; color: var(--eff-text-secondary); }
 
 /* --- Photo call to action --- */
 .eff-photo-cta {
@@ -1492,7 +1491,6 @@ img {
   .eff-chapter__art { grid-auto-rows: 31vw; }
   .eff-logos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--eff-space-md) 0.75rem; }
   .eff-logo { height: 120px; padding: 0.75rem; }
-  .eff-logos p { flex-direction: column; }
   .eff-logo img { max-width: 84%; max-height: 92px; }
   .eff-bets li { grid-template-columns: minmax(0, 1fr); gap: 0.2rem; }
   .eff-pagehead, .eff-hero, .eff-cost, .eff-chapters, .eff-now, .eff-asks, .eff-photo-cta { padding-left: 1rem; padding-right: 1rem; }

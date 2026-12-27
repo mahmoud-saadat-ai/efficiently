@@ -1418,6 +1418,14 @@ img {
 .eff-proof { width: 100%; max-height: 300px; fill: none; stroke: var(--eff-accent); stroke-width: 1.2; }
 .eff-proof .dot { fill: var(--eff-white); stroke: none; }
 
+.eff-era-logos { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin-top: 1.75rem; }
+.eff-era-logos img { width: auto; height: 26px; filter: brightness(0) invert(1); }
+.eff-era-logos .is-apple { height: 36px; }
+.eff-era-logos .is-zoox { height: 20px; }
+.eff-era-logos .is-lyft { height: 34px; }
+.eff-era-logos .is-zadar { height: 34px; }
+.eff-now .eff-era-logos img { height: auto; width: min(100%, 340px); filter: none; }
+
 .eff-now { padding: var(--eff-space-2xl) var(--eff-space-md); background: var(--eff-accent); color: var(--eff-black); }
 .eff-now .eff-h1, .eff-now .eff-chapter__years { color: var(--eff-black); }
 .eff-now .eff-h1 { font-weight: 700; margin-bottom: 0.75rem; }

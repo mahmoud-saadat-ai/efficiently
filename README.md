@@ -14,11 +14,10 @@ Efficiently backs and advises companies building real-world AI systems — robot
 
 | Page | File | Description |
 |------|------|-------------|
-| Home | `index.html` | Hero, core belief, Build/Ship/Scale, selected client work, sectors |
+| Home | `index.html` | Hero, photo strip, cost of a mistake, companies |
 | About | `about.html` | Career eras, credentials |
-| Services | `services.html` | Advisory & investment engagement details |
-| Insights | `insights.html` | Field notes and Physical AI research debriefs |
-| Contact | `contact.html` | Contact form and booking |
+| Services | `services.html` | Areas of help, investment focus |
+| Contact | `contact.html` | Booking, email, LinkedIn, contact form |
 
 ## Tech Stack
 
@@ -34,7 +33,6 @@ Efficiently backs and advises companies building real-world AI systems — robot
 efficiently/
   index.html              Home page
   about.html              About page
-  insights.html           Insights / field notes
   services.html           Services page
   contact.html            Contact page
   css/

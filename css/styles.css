@@ -1243,16 +1243,17 @@ img {
 .eff-stack .core.top { fill: var(--eff-accent); }
 .eff-stack .core.side-l { fill: #007e70; }
 .eff-stack .core.side-r { fill: #005f55; }
-.eff-stack .metal { stroke: #6f8b87; }
-.eff-stack .metal.top { fill: #2a3533; }
+.eff-stack .mesh { fill: none; stroke: var(--eff-accent); stroke-width: 1; }
+.eff-stack .screen { fill: #050808; }
+.eff-stack .trace { fill: none; stroke: var(--eff-white); stroke-width: 2.5; stroke-linejoin: round; }
 .eff-stack__label path { stroke: var(--eff-text-secondary); fill: none; }
 .eff-stack__label text { fill: var(--eff-white); font: 600 22px var(--eff-font-primary); }
 .eff-stack__layer { animation: eff-explode 1.4s cubic-bezier(0.2, 0.8, 0.2, 1) 0.3s backwards; }
 .eff-stack__label { animation: eff-appear 0.6s ease 1.3s backwards; }
-.eff-stack__layer--1 { --closed: 180px; }
-.eff-stack__layer--2 { --closed: 84px; }
-.eff-stack__layer--3 { --closed: -12px; }
-.eff-stack__layer--4 { --closed: -108px; }
+.eff-stack__layer--1 { --closed: 190px; }
+.eff-stack__layer--2 { --closed: 94px; }
+.eff-stack__layer--3 { --closed: -2px; }
+.eff-stack__layer--4 { --closed: -133px; }
 
 @keyframes eff-explode { from { transform: translateY(var(--closed)); } }
 @keyframes eff-appear { from { opacity: 0; } }

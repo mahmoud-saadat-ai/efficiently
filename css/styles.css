@@ -1352,28 +1352,29 @@ img {
 .eff-creds .eff-h4 { margin-bottom: 0.6rem; }
 
 /* --- Companies --- */
-.eff-roster { list-style: none; margin-top: var(--eff-space-lg); }
-
-.eff-roster li {
+.eff-logos {
   display: grid;
-  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) auto;
-  gap: 1rem;
-  align-items: baseline;
-  padding: 1rem 0;
-  border-bottom: 1px solid var(--eff-border-color);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--eff-space-lg) var(--eff-space-md);
+  margin-top: var(--eff-space-lg);
+  list-style: none;
 }
 
-.eff-roster strong {
-  font-size: clamp(1.7rem, 4.4vw, 3.4rem);
-  font-weight: 700;
-  line-height: 1.1;
-  letter-spacing: -0.03em;
-  color: var(--eff-white);
+.eff-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 190px;
+  padding: 1.25rem;
+  border-radius: var(--eff-radius-md);
+  background: var(--eff-white);
 }
 
-.eff-roster span { color: var(--eff-text-secondary); }
-.eff-roster em { font-style: normal; font-weight: 600; min-width: 5rem; text-align: right; }
-.eff-roster .is-inv { color: var(--eff-accent); }
+.eff-logo img { width: auto; height: auto; max-width: min(74%, 250px); max-height: 130px; }
+.eff-logo--stealth { background: none; border: 2px dashed var(--eff-text-muted); }
+.eff-logo--stealth strong { font-size: clamp(1rem, 2.2vw, 1.5rem); font-weight: 700; text-align: center; color: var(--eff-white); }
+.eff-logos p { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; margin-top: 0.8rem; color: var(--eff-text-secondary); }
+.eff-logos em { font-style: normal; font-weight: 600; color: var(--eff-white); }
 
 /* --- Photo call to action --- */
 .eff-photo-cta {
@@ -1491,8 +1492,10 @@ img {
 @media (max-width: 600px) {
   .eff-chapter__art { grid-auto-rows: 34vw; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .eff-chapter--five .eff-chapter__art figure:nth-child(4), .eff-chapter--five .eff-chapter__art figure:nth-child(5) { grid-column: auto; }
-  .eff-roster li { grid-template-columns: minmax(0, 1fr) auto; gap: 0 1rem; }
-  .eff-roster span { grid-row: 2; }
+  .eff-logos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--eff-space-md) 0.75rem; }
+  .eff-logo { height: 120px; padding: 0.75rem; }
+  .eff-logos p { flex-direction: column; }
+  .eff-logo img { max-width: 84%; max-height: 92px; }
   .eff-bets li { grid-template-columns: minmax(0, 1fr); gap: 0.2rem; }
   .eff-notes li { gap: var(--eff-space-md); }
   .eff-notes .eff-ico { width: 48px; height: 48px; }
